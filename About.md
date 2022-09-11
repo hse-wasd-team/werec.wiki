@@ -23,7 +23,7 @@
 Youtube, tiktok and various existing messengers bots/groups/chats that offer media content. RSS readers like Fiery Feeds.
 
 ### Feature list
-1. **Personal video feed creator**. Set up the feed by specifying: links to content creators, key word, mode, quantity.
+1. **Personal video feed creator**. Set up the feed by specifying: links to content creators, key word, mode (random videos, newest videos, etc.), quantity of videos per request.
 2. Manage your feeds in personal account.
 3. Connect ward's messenger to a bot. Type keyword in messenger and receive portion of videos.
 4. Wards without caretakers can use prebuild feed.
