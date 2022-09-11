@@ -31,6 +31,6 @@ RSS readers like Fiery Feeds.
 2. Manage your feeds in personal account.
 3. Connect ward's messenger to a bot. Type keyword in messenger and receive portion of videos.
 4. Wards without caretakers can use prebuild feed.
-5.
-6.
+5. **Dump subscriptions data from external system**. Login with your external platform account on WeRec, click on "import subscriptions" and choose channels that you want to add to your bot configuration, simple and fast.
+6. **Export subscriptions to external system**. Like the previous one but backwards, choose the channels that you want to subscribe to on some external platform and in one click you will add all of them to your subscription list at once.
 7. 
