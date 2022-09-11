@@ -8,19 +8,23 @@
 
 ### Product description
 
-* The project allows caretakers and others to set up a custom video feed by specifying videos source
-* Via our web app users can set up the feed and connect it to a chat bot for selected messenger
-* Tech lagged people then can access the chat bot and consume **verified** content
+**WeRec** is a personal video feed creator. Use web client to customize video feed, invite parents, friends or kids to join **WeRec**-bot in a messenger (such as Telegram, Whatsapp, etc.) and share created feed with them. This will allow to control the amount and the quality of content User's beloved people watch or to recommend others User's personal video collection.
+
+* The project allows caretakers and other users to set up a custom video feed by specifying videos source
+* Via web application users can set up the feed and connect it to a chat bot for selected messenger
+* Second-end users then can access the chat bot and consume **verified** content
 
 ### Audience
 
-* Elders (50+)
-* Kids (0-9)
+* Elderly people (50+)
+* Kids (4-12)
 * Other tech lagged people (autistic, mentally ill, e.t.c.)
+* People of any age, who want to share their prefered content
 
 ### Similar systems
 
-Youtube, tiktok and various existing messengers bots/groups/chats that offer media content. RSS readers like Fiery Feeds.
+Youtube, tiktok and various existing messengers bots/groups/chats that offer media content. 
+RSS readers like Fiery Feeds.
 
 ### Feature list
 1. **Personal video feed creator**. Set up the feed by specifying: links to content creators, key word, mode (random videos, newest videos, etc.), quantity of videos per request.
