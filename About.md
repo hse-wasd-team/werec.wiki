@@ -8,11 +8,25 @@
 
 ### Product description
 
-* The project allows caretakers and others to set up a custom video feed by specifying youtube/tiktok channels
+* The project allows caretakers and others to set up a custom video feed by specifying videos source
 * Via our web app users can set up the feed and connect it to a chat bot for selected messenger
 * Tech lagged people then can access the chat bot and consume **verified** content
 
+### Audience
+
+* Elders (50+)
+* Kids (0-9)
+* Other tech lagged people (autistic, mentally ill, e.t.c.)
+
 ### Similar systems
 
+Youtube, tiktok and various existing messengers bots/groups/chats that offer media content. RSS readers like Fiery Feeds.
 
 ### Feature list
+1. **Personal video feed creator**. Set up the feed by specifying: links to content creators, key word, mode, quantity.
+2. Manage your feeds in personal account.
+3. Connect ward's messenger to a bot. Type keyword in messenger and receive portion of videos.
+4. Wards without caretakers can use prebuild feed.
+5.
+6.
+7. 
