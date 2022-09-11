@@ -1,4 +1,4 @@
-## Product name: WeRec
+### ## Product name: WeRec
 
 ### List of team members:
 * Ramilya Yusupova (Backend Developer)
