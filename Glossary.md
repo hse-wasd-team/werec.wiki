@@ -1,3 +1,5 @@
+TODO glossary with definitions of:
+
 Video source
 
 Caretaker
@@ -5,3 +7,5 @@ Caretaker
 Ward
 
 Feed
+
+etc
