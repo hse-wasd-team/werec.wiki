@@ -3,3 +3,5 @@
 Ivan is a pensioner, he uses his mobile phone to watch videos and enjoy his retirement, most of the time he watches DIY videos, news, and pets videos. 
 
 Ivan often has troubles finding good content as search features are too complicated, so he sometimes asks his daughter to send him an interesting video.
+
+[Value proposition canvas for Ivan.](https://github.com/warkosanta/WeRec-specs/blob/main/Personas/Ivan/VP%20Canvas%20for%20Ivan.drawio.png) 
