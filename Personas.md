@@ -24,7 +24,8 @@ Ivan finds front page recommendations of YouTube not to his liking, he doesn't k
 
 User story:
 
-* **As a** messengers' user, **I want** to use messengers bot feature, so **I can** consume digital content.
-* **As a** tech lagged user, **I want** to simply type one word in my messenger app, so **I can** receive verified and trusted content on demand.
+**As a** messengers' user, **I want** to use messengers bot feature, so that **I can** consume digital content.
+
+**As a** tech lagged user, **I want** to simply type one word in my messenger app, so that **I can** receive verified and trusted content on demand.
 
 [Value proposition canvas for Ivan.](https://github.com/warkosanta/WeRec-specs/blob/main/Personas/Ivan/VP%20Canvas%20for%20Ivan.drawio.png)
