@@ -38,7 +38,7 @@ Ivan finds front page recommendations of YouTube not to his liking, he doesn't k
 
 User story:
 
-**As a** messengers' user, **I want** to use messengers bot feature, so that **I can** consume digital content.
+**As a** messengers' user, **I want** to use messengers bot feature, so that **I can** consume digital content without using another app.
 
 **As a** tech lagged user, **I want** to simply type one word in my messenger app, so that **I can** receive verified and trusted content on demand.
 
