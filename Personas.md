@@ -22,9 +22,9 @@ Ivan wishes independence, but modern apps seem impossible for him to understand 
 
 Ivan finds front page recommendations of YouTube not to his liking, he doesn't know if those videos are truth or lie. But he trusts his technically advanced relatives, they always have good recommendations.
 
-[Value proposition canvas for Ivan.](https://github.com/warkosanta/WeRec-specs/blob/main/Personas/Ivan/VP%20Canvas%20for%20Ivan.drawio.png)
-
 User story:
 
 * **As a** messengers' user, **I want** to use messengers bot feature, so **I can** consume digital content.
 * **As a** tech lagged user, **I want** to simply type one word in my messenger app, so **I can** receive verified and trusted content on demand.
+
+[Value proposition canvas for Ivan.](https://github.com/warkosanta/WeRec-specs/blob/main/Personas/Ivan/VP%20Canvas%20for%20Ivan.drawio.png)
