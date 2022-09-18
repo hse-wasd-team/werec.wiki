@@ -10,17 +10,17 @@ Misha is an iPad addict, he spends most of his time watching videos and reels on
 
 ![Svetlana](https://infortalents.com/wp-content/uploads/2016/08/blog1.jpg)
 
-Svetlana is a mom of two kids, Sasha (9 y.o.) and Sonya (11 y.o), she works from 9 to 5 and she is worried about her kids because they waste their time watching useless videos after school.
+Svetlana is a mom of two kids, Sasha (9 y.o.) and Sonya (11 y.o), she works from 9 to 5, and she is worried about her kids because they waste their time watching useless videos after school.
 
 Svetlana combines career with bringing up her children and want to do it productively without any damage to the both of spheres. While she's at work, her kids are at school, but when their day at school is over, they go to stay at their granny's house. As any normal children, Sasha and Sonya prefer watching video content (cartoons and other funny videos) when they're done with dinner and homework. But the content, that kids watch, worries Granny, because sometimes it is violent, loud, inappropriate and too mature for 10-yearolds. Svetlana regularly hears complaints from her mother about content kids consume. 
 
-But as a working mother, Svetlana can't always be there to filter what her kids watch. That is why she has to explain in words what would be better for her children to watch, so they grow up clever. She feels desperate, because YouTube and TikTok are enormous platforms and she can't fence Sasha ans Sonya from what is shown there. Same she feels about her mother, who is not able to distinguish trustful content from fakes and lies on her own.
+But as a working mother, Svetlana can't always be there to filter what her kids watch. That is why she has to explain in words what would be better for her children to watch, so they grow up clever. She feels desperate, because YouTube and TikTok are enormous platforms, and she can't fence Sasha and Sonya from what is shown there. Same she feels about her mother, who is not able to distinguish trustful content from fakes and lies on her own.
 
 User story:
 
 **As a** mom of two kids, **I want** to restrict the quality and quantity of videos my kids watch, so that **I can** be sure that they are growing up clever and healthy, not influenced by violent content on the Internet.
 
-**As a** working woman, **I want** to send my family pre-built video feeds, so that **I can** not distract from work on filtering content my kids/parents consume. 
+**As a** working woman, **I want** my family to be able to receive good content  by themselves, so that **I can** focus on work and not on filtering content for my kids and parents.
 
 [Value proposition canvas for Svetlana.](https://github.com/warkosanta/WeRec-specs/blob/main/Personas/Svetlana/VP%20Canvas%20for%20Svetlana.drawio.png)
 
