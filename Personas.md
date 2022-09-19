@@ -2,7 +2,17 @@
 
 ![Misha - iPad addict](https://cdn.mos.cms.futurecdn.net/7fRGRDQN4PHcnYtqvi7ysg-1200-80.jpg.webp)
 
-Misha is an iPad addict, he spends most of his time watching videos and reels on social media, he likes watching Anime, Cartoon, and Fun videos
+Misha is a 7-year-old kid, he studies in the first grade in primary school and has a lot of friends. Some of his classmates use their smartphones during breaks to watch videos; as a kid, he wanted to do the same.
+
+Misha's parents bought him an iPad, he liked it and learned how to install apps, and use messengers but still can't find laser-focused content on what he truly enjoys. He became an iPad addict because of the vast amount of time he spends using it, of which most is actually dedicated to trying to find what he wants instead of enjoying what he likes.
+
+As a result, Misha has two problems, the first is that he cries when he can't find what he likes, he wants to find cartoons, Anime, and funny videos easily without the hassle of searching and filtering, the second problem is that he wastes his time which causes the consequences of his parents becoming angry with him because he wastes a lot of time, doesn't study what he learns at school, and gets low grades.
+
+User story:
+
+As a kid, I want to find Anime, cartoons, and funny videos without searching and filtering because it's hard for me.
+
+As a kid, I want to find videos I enjoy easily in a shorter time so that my parents don't be angry with me because of wasting my time and affecting my studies negatively.
 
 [Value proposition canvas for Misha.](https://github.com/warkosanta/WeRec-specs/blob/main/Personas/Misha/VP%20Canvas%20for%20Misha.drawio.png)
 
