@@ -1,11 +1,11 @@
-TODO glossary with definitions of:
+**Video source** - a link to a video content on the Internet that is used in external applications.
 
-Video source
+**Feed** - a stream of content that user can scroll through in order to entertain or educate himself.
 
-Caretaker
+**Ward** - a person who needs help and support. 
 
-Ward
+**Caretaker** - a person who looks after a ward.
 
-Feed
+**Messenger** - a mobile or desktop application that enables chat, voice and video communications between the social media site's web-based messaging and smartphones.
 
-etc
+**Chat bot** - a software or computer program that simulates human conversation or "chatter" through text or voice interactions.
