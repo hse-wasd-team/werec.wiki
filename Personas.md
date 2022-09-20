@@ -10,11 +10,11 @@ As a result, Misha has two problems, the first is that he cries when he can't fi
 
 User story:
 
-As a kid, I want to find Anime, cartoons, and funny videos without searching and filtering because it's hard for me.
+**As a** kid, **I want** to find anime, cartoons, and funny videos without efforts, **so that** I won't be troubled with searching and filtering systems.
 
-As a kid, I want to find videos I enjoy easily in a shorter time so that my parents don't be angry with me because of wasting my time and affecting my studies negatively.
+**As a** kid, **I want** to find videos that are safe to watch for my age, **so that** my parents won't be worried about me wasting time and affecting my studies and growth negatively.
 
-[Value proposition canvas for Misha.](https://github.com/warkosanta/WeRec-specs/blob/main/Personas/Misha/VP%20Canvas%20for%20Misha.drawio.png)
+[Value proposition canvas for Misha.](https://github.com/warkosanta/WeRec-specs/blob/main/Task%203/Personas/Misha/VP%20Canvas%20for%20Misha.drawio.png)
 
 # Svetlana
 
@@ -32,7 +32,7 @@ User story:
 
 **As a** working woman, **I want** my family to be able to receive good content  by themselves, so that **I can** focus on work and not on filtering content for my kids and parents.
 
-[Value proposition canvas for Svetlana.](https://github.com/warkosanta/WeRec-specs/blob/main/Personas/Svetlana/VP%20Canvas%20for%20Svetlana.drawio.png)
+[Value proposition canvas for Svetlana.](https://github.com/warkosanta/WeRec-specs/blob/main/Task%203/Personas/Svetlana/VP%20Canvas%20for%20Svetlana.drawio.png)
 
 # Ivan
 
@@ -52,4 +52,4 @@ User story:
 
 **As a** tech lagged user, **I want** to simply type one word in my messenger app, so that **I can** receive verified and trusted content on demand.
 
-[Value proposition canvas for Ivan.](https://github.com/warkosanta/WeRec-specs/blob/main/Personas/Ivan/VP%20Canvas%20for%20Ivan.drawio.png)
+[Value proposition canvas for Ivan.](https://github.com/warkosanta/WeRec-specs/blob/main/Task%203/Personas/Ivan/VP%20Canvas%20for%20Ivan.drawio.png)
