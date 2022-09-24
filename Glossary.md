@@ -1,6 +1,6 @@
 **Video source** - a link to a video content on the Internet that is used in external applications.
 
-**Feed** - a stream of content that user can scroll through in order to entertain or educate himself.
+**Feed** - a keyword and list of video sources, users can connect to the feed and receive its content.
 
 **Ward** - a person who needs help and support. 
 
