@@ -4,7 +4,7 @@
 * Ramilya Yusupova (Backend Developer)
 * Arina Smirnova (Project Manager)
 * Sergey Zhurbey (Backend Developer + Tester)
-* Andrey Kahn (Frontend Developer)
+* Andrey Kan (Frontend Developer)
 * Mahmoud Hossameldin (Frontend Developer)
 
 ### Product description
