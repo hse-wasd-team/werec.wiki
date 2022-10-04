@@ -118,11 +118,39 @@ Wards without caretakers can use prebuild feed.
 | **Actor** | Caretaker |
 | **Description** | User can make his feed public for others to watch and leave a review |
 
+### Use case #9 
+
+| Use case Name | View public feed |
+| :---: | :-------: |
+| **Actor** | Ward, Caretaker |
+| **Description** | User can view public feeds, copy unique codes to subscribe and leave a review |
+
+### Use case #10 
+
+| Use case Name | Leave review |
+| :---: | :-------: |
+| **Actor** | Ward |
+| **Description** | User can rate and comment public feeds |
+
 ## Feature #5
 Dump subscriptions data from external system. Login with your external platform account on WeRec, click on "import subscriptions" and choose channels that you want to add to your bot configuration.
 
+### Use case #11
+
+| Use case Name | Import subscriptions |
+| :---: | :-------: |
+| **Actor** | Caretaker |
+| **Description** | User can add sources to feed configuration automatically by dumping subscription list from third-party platform |
+
 ## Feature #6
 Export subscriptions to external system. Like the previous one but backwards, choose the channels (from any bot sources list) that you want to subscribe to on some external platform and in one click you will add all of them to your subscription list at once.
+
+### Use case #12
+
+| Use case Name | Export subscriptions |
+| :---: | :-------: |
+| **Actor** | Caretaker |
+| **Description** | User can extend subscription list on third-party platform with channels from prefered feeds |
 
 ## Feature #7
 Public channels compilations. Collect a subscriptions pool of your taste and publish it for others use. Score stars on your compilation, that will show people's appreciation.
