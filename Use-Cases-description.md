@@ -1,6 +1,6 @@
 # Use Case Diagram
 
-![](https://github.com/warkosanta/WeRec-specs/blob/main/Task%205/UseCase%20Diagram.png)
+![](https://github.com/RamilyaYus/WeRec-specs/blob/main/Task%205/Use%20Case%20diagram.png)
 
 # Use Cases Description
 
