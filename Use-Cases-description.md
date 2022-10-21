@@ -48,6 +48,7 @@ Personal video feed creation. Set up the feed by specifying: links to content cr
 |                  | 3. User may add several configs to the created feed (optional) |
 |                  | 4. User saves changes |
 | **Post-condition** | 1. Feed is now displayed in User's personal account |
+|                  | 2. Information on created feed with its configs is being sent to the database |
 | **Alternatives** | 2. If feed doesn't contain any configurations, feed page displays 'No videos yet' message |
 
 ## Feature #2
