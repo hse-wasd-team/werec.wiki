@@ -1,6 +1,6 @@
 # Use Case Diagram
 
-![](https://github.com/RamilyaYus/WeRec-specs/blob/main/Task%205/Use%20Case%20diagram.png)
+![](https://github.com/hse-wasd-team/werec/blob/main/systemAnalysis/task5/useCaseDiagram.png)
 
 # Use Cases Description
 
@@ -17,8 +17,8 @@ Main functional of the web-client is available after authorization.
 | **Primary scenario** | 1a. User enters email and password in a registartion form |
 |                  | 1b. User logs in using third-party source |
 |                  | 2. User verifies email |
-| **Post-condition** | User is logged in successfully |
-| **Alternatives** | |
+| **Post-condition** | User is logged in successfully, personal account is created |
+| **Alternatives** | -- |
 
 ### Use case #1
 
@@ -43,12 +43,12 @@ Personal video feed creation. Set up the feed by specifying: links to content cr
 | **Actor** | Caretaker |
 | **Description** | User can create personal video feed by setuping feed configuration |
 | **Pre-condition** |  User is logged in |
-| **Primary scenario** | 1. User creates new feed, specifying its name |
-|                  | 2. User fill the configuration form: provides keyword, list of sources related to this keyword and quantity of videos per request |
+| **Primary scenario** | 1. User creates new feed, specifying its name, description, visibility (public, private) |
+|                  | 2. User adds configurations and fills the configuration form: provides keyword, list of sources related to this keyword and quantity of videos per request |
 |                  | 3. User may add several configs to the created feed (optional) |
-| **Post-condition** | 1. System generates unique code, so the Caretaker may share it with Ward |
-|                    | 2. Feed is now displayed in User's personal account |
-| **Alternatives** | |
+|                  | 4. User saves changes |
+| **Post-condition** | 1. Feed is now displayed in User's personal account |
+| **Alternatives** | 2. If feed doesn't contain any configurations, feed page displays 'No videos yet' message |
 
 ## Feature #2
 Manage feeds in personal account.
@@ -58,7 +58,7 @@ Manage feeds in personal account.
 | Use case Name | Edit feed |
 | :---: | :-------: |
 | **Actor** | Caretaker |
-| **Description** | User can edit feed configurations |
+| **Description** | User can edit feed components and configurations |
 
 ### Use case #4
 
@@ -82,12 +82,12 @@ Connect ward's messenger to a bot. Type keyword in messenger and receive portion
 | Use case Name | Subscribe to feed |
 | :---: | :-------: |
 | **Actor** | Ward |
-| **Description** | User can subscribe to share feeds |
+| **Description** | User can subscribe to shared feeds |
 | **Pre-condition** | 1. User is connected to chat-bot |
-|                   | 2. User has unique code of feed |
+|                   | 2. User had got unique code of feed |
 | **Primary scenario** | 1. User connects to feed by typing unique code of the new feed |
 |                      | 2. User subscribes to selected feed |
-| **Post-condition** | 1. Feed is now in the User's personal feed list |
+| **Post-condition** | 1. Feed is now in the User's subscriptions list |
 | **Alternatives** | If unique code is not correct, bot will notify user about it |
 
 ### Use case #7
@@ -95,13 +95,13 @@ Connect ward's messenger to a bot. Type keyword in messenger and receive portion
 | Use case Name | Get videos |
 | :---: | :-------: |
 | **Actor** | Caretaker |
-| **Description** | User can consume verified video content, prepared specially for him |
+| **Description** | User can consume verified video content prepared specially for him |
 | **Pre-condition** | 1. User is connected to chat-bot |
 | **Primary scenario** | 1. User connects to feed from the list of subscriptions |
 |                  | 2. User requests the list of available keywords |
 |                  | 3. User selects keyword and gets portion of videos |
 | **Post-condition** | |
-| **Alternatives** | |
+| **Alternatives** | If no more videos are available, user will be notified |
 
 
 ![](https://github.com/warkosanta/WeRec-specs/blob/main/Task%205/Sequence%20Diagram.%20Get%20videos.png)
@@ -123,7 +123,7 @@ Wards without caretakers can use prebuild feed.
 | Use case Name | View public feed |
 | :---: | :-------: |
 | **Actor** | Ward, Caretaker |
-| **Description** | User can view public feeds, copy unique codes to subscribe and leave a review |
+| **Description** | User can view public feeds, get unique codes to subscribe and leave a review |
 
 ### Use case #10 
 
