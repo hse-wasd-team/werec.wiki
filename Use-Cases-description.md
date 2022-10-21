@@ -105,9 +105,7 @@ Connect ward's messenger to a bot. Type keyword in messenger and receive portion
 | **Alternatives** | If no more videos are available, user will be notified |
 
 
-![](https://github.com/warkosanta/WeRec-specs/blob/main/Task%205/Sequence%20Diagram.%20Get%20videos.png)
-
-![](https://github.com/warkosanta/WeRec-specs/blob/main/Task%205/Activity%20Diagram.%20Get%20videos.png)
+**ЗАЛЕЙ И ВСТАВЬ ДИАГРАММЫ (послед, кооп, колаб)**
 
 ## Feature #4
 Wards without caretakers can use prebuild feed.
