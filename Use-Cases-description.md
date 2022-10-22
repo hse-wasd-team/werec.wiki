@@ -51,6 +51,11 @@ Personal video feed creation. Set up the feed by specifying: links to content cr
 |                  | 2. Information on created feed with its configs is being sent to the database |
 | **Alternatives** | 2. If feed doesn't contain any configurations, feed page displays 'No videos yet' message |
 
+![](https://github.com/hse-wasd-team/werec/blob/main/systemAnalysis/finalpres/activityCreateFeed.png)
+
+![](https://github.com/hse-wasd-team/werec/blob/main/systemAnalysis/finalpres/coopeartionCreateFeed.png)
+
+
 ## Feature #2
 Manage feeds in personal account.
 
@@ -104,8 +109,7 @@ Connect ward's messenger to a bot. Type keyword in messenger and receive portion
 | **Post-condition** | |
 | **Alternatives** | If no more videos are available, user will be notified |
 
-
-**ЗАЛЕЙ И ВСТАВЬ ДИАГРАММЫ (послед, кооп, колаб)**
+![](https://github.com/hse-wasd-team/werec/blob/main/systemAnalysis/finalpres/cooperationGetvideos.png)
 
 ## Feature #4
 Wards without caretakers can use prebuild feed.
