@@ -14,7 +14,7 @@ User story:
 
 **As a** kid, **I want** to find videos that are safe to watch for my age, **so that** my parents won't be worried about me wasting time and affecting my studies and growth negatively.
 
-[Value proposition canvas for Misha.](https://github.com/warkosanta/WeRec-specs/blob/main/Task%203/Personas/Misha/VP%20Canvas%20for%20Misha.drawio.png)
+[Value proposition canvas for Misha.](https://github.com/hse-wasd-team/werec/blob/main/systemAnalysis/task3/Personas/Misha/VPCanvasForMisha.png)
 
 # Svetlana
 
@@ -32,7 +32,7 @@ User story:
 
 **As a** working woman, **I want** my family to be able to receive good content  by themselves, so that **I can** focus on work and not on filtering content for my kids and parents.
 
-[Value proposition canvas for Svetlana.](https://github.com/warkosanta/WeRec-specs/blob/main/Task%203/Personas/Svetlana/VP%20Canvas%20for%20Svetlana.drawio.png)
+[Value proposition canvas for Svetlana.](https://github.com/hse-wasd-team/werec/blob/main/systemAnalysis/task3/Personas/Svetlana/VPCanvasForSvetlana.png)
 
 # Ivan
 
@@ -52,4 +52,4 @@ User story:
 
 **As a** tech lagged user, **I want** to simply type one word in my messenger app, so that **I can** receive verified and trusted content on demand.
 
-[Value proposition canvas for Ivan.](https://github.com/warkosanta/WeRec-specs/blob/main/Task%203/Personas/Ivan/VP%20Canvas%20for%20Ivan.drawio.png)
+[Value proposition canvas for Ivan.](https://github.com/hse-wasd-team/werec/blob/main/systemAnalysis/task3/Personas/Ivan/VPCanvasForIvan.png)
