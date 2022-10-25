@@ -36,7 +36,7 @@ User story:
 
 # Ivan
 
-<img align="left" src="https://images.unsplash.com/photo-1603711549213-768a23c97437?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=435&q=80">
+[](https://images.unsplash.com/photo-1603711549213-768a23c97437?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=435&q=80)
 
 Ivan is a pensioner, he uses his mobile phone to watch videos and enjoy retirement, most of the time he watches DIY videos, news, and pets videos. All of Ivan relatives live far away and occasionally visit him.
 
