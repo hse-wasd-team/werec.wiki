@@ -32,7 +32,7 @@ User story:
 
 **As a** working woman, **I want** my family to be able to receive good content  by themselves, so that **I can** focus on work and not on filtering content for my kids and parents.
 
-[Value proposition canvas for Svetlana.](https://github.com/hse-wasd-team/werec/blob/main/systemAnalysis/task3/Personas/Svetlana/VPCanvasForSvetlana.png)
+[Value proposition canvas for Svetlana.](https://github.com/hse-wasd-team/werec/blob/main/systemAnalysis/task3/Personas/Svetlana/VPCanvasForSvetlana.drawio.png)
 
 # Ivan
 
