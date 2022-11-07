@@ -23,7 +23,7 @@ We consider that n is the number of chars in a string and m is the size of the i
 Zhurbey Sergey: O(n\*m)  
 Sesegma: O(n\*m + n\*logn)  
 **task 2**:  
-Zhurbey Sergey: Exponential - algorithms finds all solutions for given n  
+Zhurbey Sergey: Exponential - algorithm finds all solutions for given n  
 Sesegma: O(n) - algorithm finds exactly one solution for given n  
 
 5) _If you are asked to implement a similar program, which of the solutions would you reuse?_  
