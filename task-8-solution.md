@@ -27,6 +27,6 @@ Zhurbey Sergey: Exponential - algorithm finds all solutions for given n
 Sesegma: O(n) - algorithm finds exactly one solution for given n  
 
 5) _If you are asked to implement a similar program, which of the solutions would you reuse?_  
-**task 1**: In this task it's easier to use _stepwise refinment_ method to distinguish atomic functions and there are no complex data structures. Another good option is _ADT_  
+**task 1**: In this task it's easier to use _stepwise refinment_ method to distinguish atomic functions as there are no complex data structures. Another good option is _ADT_  
 **task 2**: For this task good options are _Pipes & Filters_ and _Implicit Invocation_ as algorithms are more complex and these aproaches fix the interfaces between different modules
 
