@@ -20,8 +20,8 @@ _Stepwise refinment_, as we don't need to manage complicated structures and just
 4) _which solution is seemingly more performant?_  
 **task 1**:  
 We consider that n is the number of chars in a string and m is the size of the index(context around the keyword). In this case solutions complexities are:  
-Zhurbey: O(n*m)  
-Sesegma: O(n*m + n\*logn)  
+Zhurbey: O(n\*m)  
+Sesegma: O(n\*m + n\*logn)  
 **task 2**:  
 Zhurbey: Exponential - algorithms finds all solutions for given n  
 Sesegma: O(n) - algorithm finds exactly one solution for given n  
