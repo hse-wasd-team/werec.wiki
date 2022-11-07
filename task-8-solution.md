@@ -8,7 +8,7 @@ Mahmoud | 1. ADT | 2. Main/Subroutine with stepwise refinement
 
 
 
-1) _in which case it is easier to change the implementation algorithm in each of the modules?_
+1) _in which case it is easier to change the implementation algorithm in each of the modules?_  
 _ADT_ and _Implicit invocation_, as there are interfaces that incapsulates method which can be easily changed
 
 2) _In which solution it is easier (= seemingly less effort) to change data representation?_  
