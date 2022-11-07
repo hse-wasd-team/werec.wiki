@@ -1,5 +1,3 @@
-<google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
-
 Used solutions table:
 
 person | KWIC | Queens
@@ -24,7 +22,6 @@ _Stepwise refinment_, as we don't need to manage complicated structures and just
 We consider that n is the number of chars in a string and m is the size of the index(context around the keyword). In this case solutions complexities are:  
 Zhurbey: O(n*m)  
 Sesegma: O(n*m + n\*logn)  
-
 **task 2**:  
 Zhurbey: Exponential - algorithms finds all solutions for given n  
 Sesegma: O(n) - algorithm finds exactly one solution for given n  
